@@ -43,6 +43,38 @@ const districtsOf = d => [...new Set(d.stations.map(s => s.district || CATALOG_B
   .sort((a, b) => Object.keys(DISTRICTS).indexOf(a) - Object.keys(DISTRICTS).indexOf(b));
 const pts = d => [d.start, ...d.stations, d.finish].filter(p => isFinite(+p?.lat) && isFinite(+p?.lon) && p.lat !== "" && p.lon !== "");
 export function walkKm(d) { return routeLength(pts(d).map(p => ({ lat: +p.lat, lon: +p.lon }))) * 1.3; }
+
+const hasPos = p => p && p.lat !== "" && p.lon !== "" && p.lat != null && isFinite(+p.lat) && isFinite(+p.lon);
+// Visszaadja az állomások új sorrendjét (régi indexek tömbje), vagy null-t, ha nincs mit rendezni / nem változik.
+// Rögzített végpontok: Start (ha van) és Cél (ha van). Legközelebbi szomszéd + 2-opt javítás.
+export function orderStations(d) {
+  const S = d.stations, st = hasPos(d.start) ? d.start : null, fi = hasPos(d.finish) ? d.finish : null;
+  if (!st && !fi) return null;
+  const idx = S.map((_, i) => i).filter(i => hasPos(S[i])), rest = S.map((_, i) => i).filter(i => !hasPos(S[i]));
+  if (idx.length < 2) return null;
+  const dist = (a, b) => distance(+a.lat, +a.lon, +b.lat, +b.lon);
+  const from = st || fi, to = st ? fi : null; // ha csak Cél van, onnan visszafelé építjük, majd megfordítjuk
+  let left = idx.slice(), path = [], cur = from;
+  while (left.length) {
+    let bk = 0; left.forEach((i, k) => { if (dist(cur, S[i]) < dist(cur, S[left[bk]])) bk = k; });
+    cur = S[left[bk]]; path.push(left.splice(bk, 1)[0]);
+  }
+  const P = i => i === -1 ? from : i === -2 ? to : S[i];
+  const full = [-1, ...path, ...(to ? [-2] : [])];
+  const seg = (a, b) => (a === -2 || b === -2) && !to ? 0 : dist(P(a), P(b));
+  for (let improved = true, guard = 0; improved && guard < 200; guard++) {
+    improved = false;
+    for (let a = 1; a < full.length - 1; a++) for (let b = a + 1; b < full.length - (to ? 1 : 0); b++) {
+      const before = seg(full[a - 1], full[a]) + (b + 1 < full.length ? seg(full[b], full[b + 1]) : 0);
+      const after = seg(full[a - 1], full[b]) + (b + 1 < full.length ? seg(full[a], full[b + 1]) : 0);
+      if (after + 1e-6 < before) { full.splice(a, b - a + 1, ...full.slice(a, b + 1).reverse()); improved = true; }
+    }
+  }
+  let order = full.filter(i => i >= 0);
+  if (!st) order.reverse();
+  order = [...order, ...rest];
+  return order.every((v, k) => v === k) ? null : order;
+}
 export function autoName(d) {
   const ds = districtsOf(d);
   const where = [d.city || "", ds.length ? ds.length > 3 ? `${ds.length} kerület` : ds.map(x => x + ".").join(", ") + " ker." : ""].filter(Boolean).join(" ");
@@ -111,7 +143,21 @@ export function viewEditor() {
   let d = migrate(ls.get("kv-draft")) || emptyDraft();
   // a katalógusból jött (és kézzel nem bemért) állomások a legfrissebb koordinátát kapják
   d.stations.forEach(s => { const c = CATALOG_BY_ID[s.catalogId]; if (c && !["kezi", "bemert"].includes(s.conf)) Object.assign(s, { lat: c.lat, lon: c.lon, conf: c.conf, gone: !!c.gone }); });
-  const saveD = () => ls.set("kv-draft", d);
+  // Automatikus sorrend: minden mentés előtt a Start és a Cél közötti legrövidebb gyalogút szerint rendez
+  // (új állomás, törlés, áthelyezés után is). A kézi ↑/↓ kikapcsolja; az Állomások fülön visszakapcsolható.
+  const saveD = () => {
+    if (d.autoOrder !== false) {
+      const perm = orderStations(d);
+      if (perm) {
+        const inv = new Map(perm.map((old, neu) => [old, neu]));
+        const remapSet = S => new Set([...S].map(k => typeof k === "number" && inv.has(k) ? inv.get(k) : k));
+        d.stations = perm.map(i => d.stations[i]);
+        openSt = remapSet(openSt); openQ = remapSet(openQ);
+        aiReview = Object.fromEntries(Object.entries(aiReview).map(([k, v]) => [inv.get(+k) ?? k, v]));
+      }
+    }
+    ls.set("kv-draft", d);
+  };
   let tab = d.mode ? "stations" : "stations", addTab = "catalog", clickMode = d.mode === "empty" ? "station" : "none", pendingMove = null;
   let startOpen = !d.mode, startMode = d.mode || "", openSt = new Set(), openQ = new Set(), aiReview = {};
   let catFilter = { district: "", q: "", onMap: false, auto: true }, finderRes = [];
@@ -357,6 +403,7 @@ export function viewEditor() {
   }
   function stationsTab() {
     return `<div class="stations">
+      <label class="chk small"><input type="checkbox" id="autoOrder" ${d.autoOrder !== false ? "checked" : ""}> Automatikus sorrend (Starttól a Célig a legrövidebb úton)</label>
       ${endCard("start")}
       ${d.stations.map(stationCard).join("") || `<div class="empty card tight"><p><b>Még nincs állomás.</b></p><p class="small muted">Válassz sablont fent, vagy a „Pontok hozzáadása” fülön a Budapest-listából, vagy a térkép fölötti „+ Állomás” gombbal kattints a térképre.</p><button type="button" class="btn small" data-tab-go="add">Pontok hozzáadása</button></div>`}
       ${endCard("finish")}
@@ -498,6 +545,7 @@ export function viewEditor() {
       const p = typeof k === "number" ? d.stations[k] : d[k];
       if (openSt.has(k) && map && p?.lat !== "" && isFinite(+p?.lat)) map.panTo([+p.lat, +p.lon]);
     });
+    if ($("#autoOrder")) $("#autoOrder").onchange = e => { d.autoOrder = e.target.checked; saveD(); renderSide(); drawMap(); if (d.autoOrder) toast("Az állomások sorrendje a Start és a Cél között automatikusan rendeződik.", "ok"); };
     if ($("#closeAll")) $("#closeAll").onclick = () => { openSt = new Set(); renderSide(); };
     $$("[data-tab-go]", s).forEach(b => b.onclick = () => { tab = b.dataset.tabGo; renderSide(); });
     $$("[data-act]", s).forEach(b => b.onclick = () => stationAction(b.dataset.act, +b.dataset.i, b));
@@ -551,6 +599,7 @@ export function viewEditor() {
 
   function stationAction(act, i, btn) {
     const S = d.stations;
+    if ((act === "up" || act === "down") && d.autoOrder !== false) { d.autoOrder = false; toast("Kézi sorrend: az automatikus rendezést kikapcsoltam (az Állomások fülön visszakapcsolható)."); }
     if (act === "up" && i > 0) { [S[i - 1], S[i]] = [S[i], S[i - 1]]; openSt = new Set(); }
     else if (act === "down" && i < S.length - 1) { [S[i + 1], S[i]] = [S[i], S[i + 1]]; openSt = new Set(); }
     else if (act === "del") { if (!btn.classList.contains("armed")) { btn.classList.add("armed"); btn.textContent = "Törlöd?"; setTimeout(() => { if (btn.isConnected) { btn.classList.remove("armed"); btn.textContent = "✕"; } }, 3000); return; } S.splice(i, 1); openSt = new Set(); openQ = new Set(); aiReview = {}; }

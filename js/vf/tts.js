@@ -58,6 +58,16 @@ export const player = {
   }
 };
 
+// Ha van saját Gemini-kulcs, a hangot előre, a háttérben legyártja (és eltárolja), így a lejátszás azonnal indul.
+// Csak a megnyitott állomást és a következőt kéri le, egy szöveg egyszer kerül pénzbe.
+const pending = new Set();
+export function prefetch(item) {
+  const p = prefs.get();
+  if (!p.apiKey || !item?.text || pending.has(item.key)) return;
+  pending.add(item.key);
+  geminiTts(item.text, item.lang, p.apiKey, p.voice).catch(e => console.warn("AI-hang előtöltés nem sikerült:", e.message)).finally(() => pending.delete(item.key));
+}
+
 async function playUrl(url, source) {
   audio.src = url;
   set({ source });
@@ -100,7 +110,7 @@ export async function geminiTts(text, lang, key, voice = "Charon", { noCache = f
       headers: { "Content-Type": "application/json", "x-goog-api-key": key },
       body: JSON.stringify({
         contents: [{ role: "user", parts: [{ text }] }],
-        generationConfig: { responseModalities: ["AUDIO"], speechConfig: { voiceConfig: { voice } } }
+        generationConfig: { responseModalities: ["AUDIO"], speechConfig: { voiceConfig: { prebuiltVoiceConfig: { voiceName: voice } } } }
       })
     });
   } finally { clearTimeout(timer); }
