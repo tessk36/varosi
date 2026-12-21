@@ -1,0 +1,21 @@
+# Tartalék ébrentartás: ha a Netlify ütemezett függvény nem fut, ez naponta meghívja a Supabase ping() függvényét.
+# Beállítás: a GitHub-repóban Settings → Secrets and variables → Actions → New repository secret:
+#   SUPABASE_URL       pl. https://xxxx.supabase.co
+#   SUPABASE_ANON_KEY  a publishable (anon) kulcs
+name: Supabase keepalive
+on:
+  schedule:
+    - cron: "17 5 * * *"
+  workflow_dispatch:
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - name: ping()
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_ANON_KEY: ${{ secrets.SUPABASE_ANON_KEY }}
+        run: |
+          if [ -z "$SUPABASE_URL" ] || [ -z "$SUPABASE_ANON_KEY" ]; then echo "Nincs beállítva a SUPABASE_URL / SUPABASE_ANON_KEY titok."; exit 0; fi
+          curl -fsS -X POST "${SUPABASE_URL%/}/rest/v1/rpc/ping" \
+            -H "apikey: $SUPABASE_ANON_KEY" -H "Content-Type: application/json" -d '{}'

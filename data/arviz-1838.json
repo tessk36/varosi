@@ -1,0 +1,195 @@
+{
+  "id": "arviz-1838",
+  "mode": "mystery",
+  "sample": true,
+  "_note": "MINTA. A tények a „Városi séta- és nyomozós modul – terv” Rejtély-pilotjából és a We Love Budapest cikkéből valók; a végleges szöveghez több forrás kell. A helyszíni feladványokat (kódbetű, becslés) bejáráskor véglegesítjük; addig a feladványok a forrásban szereplő tényekből jönnek ki. Koordináták becsültek. Ebben a verzióban a válaszokat a böngésző ellenőrzi; a szerveroldali ellenőrzés (team_solve) a Rejtély-pilot szakaszban jön.",
+  "title": { "hu": "A nagy árvíz, 1838", "en": "The great flood, 1838", "de": "Das große Hochwasser, 1838", "it": "La grande alluvione, 1838" },
+  "kicker": { "hu": "Rejtély · Pest, 1838", "en": "Mystery · Pest, 1838", "de": "Rätsel · Pest, 1838", "it": "Mistero · Pest, 1838" },
+  "minutes": "90–120",
+  "theme": "story",
+  "lead": { "hu": "1838. március 13. A jégtorlasz megállítja a Dunát, a víz kilép a medréből, és napokra elönti Pestet." },
+  "intro": { "hu": "Városi krónikás vagy. A mai városban megmaradt jelekből rakod össze, mi történt, és ki volt a báró, aki csónakkal mentette az embereket, miközben bíróság elé állították." },
+  "startPlace": { "hu": "Vigadó tér, Duna-part", "en": "Vigadó Square, Danube bank", "de": "Vigadó-Platz, Donauufer", "it": "Piazza Vigadó, riva del Danubio" },
+  "sources": ["We Love Budapest: Budapest 1838-as árvize és nyomai", "Telex: Eltűnt az 1838-as árvízszintjelző tábla a Bem térről (2024)"],
+  "scoring": { "solve": 100, "hints": [10, 25, 50], "wrong": 5, "wrongMax": 20, "final": [150, 75, 75] },
+  "cast": ["wesselenyi", "liszt"],
+  "chapters": [
+    {
+      "id": "c1",
+      "title": { "hu": "A hiányzó jel", "en": "The missing mark", "de": "Die fehlende Markierung", "it": "Il segno mancante" },
+      "place": { "hu": "Vigadó tér, Duna-part" },
+      "lat": 47.49555, "lon": 19.04735, "radius": 25,
+      "story": { "hu": "A Vigadó téri emlékmű 1876 óta jelzi a Duna nagy áradásait. Az ügyed éve, 1838, mégsincs rajta. Nézd meg a jeleket és a mellette álló jegypénztárépületet." },
+      "task": {
+        "kind": { "hu": "Kikövetkeztetés" },
+        "type": "choice",
+        "q": { "hu": "Miért nincs rajta az 1838-as árvíz?" },
+        "options": [
+          { "id": "a", "t": { "hu": "1876 előtt még senki sem mért árvizet" } },
+          { "id": "b", "t": { "hu": "A jele a jegypénztár tetejénél is magasabbra kerülne" } },
+          { "id": "c", "t": { "hu": "Az emlékmű csak a budai árvizeket mutatja" } }
+        ],
+        "answer": ["b"],
+        "hints": [
+          { "hu": "Nézd meg, milyen magasan van a legmagasabb jel, és mi áll mellette." },
+          { "hu": "Az 1838-as árvíz sokkal nagyobb volt, mint bármelyik, amelyik az emlékművön szerepel." },
+          { "hu": "A megoldás: a jele a jegypénztár tetejénél is magasabbra kerülne (B)." }
+        ]
+      },
+      "backup": {
+        "type": "choice",
+        "q": { "hu": "Mióta mért árvizek szintjét mutatja az emlékmű?" },
+        "options": [ { "id": "a", "t": "1838" }, { "id": "b", "t": "1876" }, { "id": "c", "t": "1945" } ],
+        "answer": ["b"]
+      },
+      "facts": { "hu": "A Vigadó téri emlékmű az 1876 óta mért árvizek szintjét jelzi. 1838-as jel nincs rajta, mert az a jegypénztárépület tetejét is ellepte volna." },
+      "source": "We Love Budapest",
+      "clue": { "hu": "1838-ban a víz magasabbra ért, mint bármelyik árvíz 1876 óta." }
+    },
+    {
+      "id": "c2",
+      "title": { "hu": "A márványtérkép", "en": "The marble map", "de": "Die Marmorkarte", "it": "La mappa di marmo" },
+      "place": { "hu": "Egyetem tér és Király Pál utca sarka" },
+      "lat": 47.48955, "lon": 19.05905, "radius": 25,
+      "story": { "hu": "Egy belvárosi ház falán márványba vésett térkép őrzi az árvíz emlékét. Keresd meg a sarkon." },
+      "task": {
+        "kind": { "hu": "Megfigyelés" },
+        "type": "choice",
+        "q": { "hu": "Mit ábrázol a márványba vésett tábla?" },
+        "options": [
+          { "id": "a", "t": { "hu": "Az árvizet: Pest 1838-as elöntését" } },
+          { "id": "b", "t": { "hu": "A Lánchíd terveit" } },
+          { "id": "c", "t": { "hu": "A középkori pesti városfalat" } }
+        ],
+        "answer": ["a"],
+        "sampleNote": { "hu": "MINTA: a végleges feladvány a tábla egy részletéből ad kódbetűt; ezt bejáráskor rögzítjük." },
+        "hints": [
+          { "hu": "A tábla neve a krónikádban: árvíztérkép." },
+          { "hu": "Nem híd és nem fal: valami, ami 1838 márciusában történt." },
+          { "hu": "A megoldás: az árvizet, Pest 1838-as elöntését (A)." }
+        ]
+      },
+      "backup": {
+        "type": "choice",
+        "q": { "hu": "Melyik hónapban öntötte el a víz Pestet 1838-ban?" },
+        "options": [ { "id": "a", "t": { "hu": "Március" } }, { "id": "b", "t": { "hu": "Július" } }, { "id": "c", "t": { "hu": "November" } } ],
+        "answer": ["a"]
+      },
+      "facts": { "hu": "Az Egyetem tér és a Király Pál utca sarkán márványba vésett árvíztérkép emlékezik az 1838-as árvízre." },
+      "source": "We Love Budapest",
+      "clue": { "hu": "Az árvíznek térképe is van: a belváros nagy része víz alá került." }
+    },
+    {
+      "id": "c3",
+      "title": { "hu": "A csónakos", "en": "The boatman", "de": "Der Bootsmann", "it": "Il barcaiolo" },
+      "place": { "hu": "Ferenciek tere, Belvárosi ferences templom" },
+      "lat": 47.49260, "lon": 19.05620, "radius": 25,
+      "story": { "hu": "A ferences templom falán dombormű áll: egy férfi csónakon ment ki egy családot az árból. Krónikádban a neve még üres. Ki volt ő?" },
+      "task": {
+        "kind": { "hu": "Megfigyelés a domborművön" },
+        "type": "text",
+        "q": { "hu": "Kit ábrázol a dombormű? Írd be a vezetéknevét!" },
+        "answer": ["Wesselényi", "Wesselényi Miklós", "Miklós Wesselényi", "báró Wesselényi Miklós"],
+        "hints": [
+          { "hu": "Olvasd el a dombormű feliratát." },
+          { "hu": "Báró volt, és a VII. kerületben utca viseli a nevét." },
+          { "hu": "A megoldás: Wesselényi (Wesselényi Miklós)." }
+        ]
+      },
+      "backup": {
+        "type": "choice",
+        "q": { "hu": "Ki mentette csónakkal az embereket az 1838-as árvízben?" },
+        "options": [ { "id": "a", "t": "Széchenyi István" }, { "id": "b", "t": "Wesselényi Miklós" }, { "id": "c", "t": "Liszt Ferenc" } ],
+        "answer": ["b"]
+      },
+      "facts": { "hu": "A Belvárosi ferences templom falán dombormű örökíti meg, ahogy {{wesselenyi|Wesselényi Miklós}} csónakon ment egy családot." },
+      "source": "We Love Budapest",
+      "clue": { "hu": "A mentő neve: Wesselényi Miklós báró." }
+    },
+    {
+      "id": "c4",
+      "title": { "hu": "A mutató kéz", "en": "The pointing hand", "de": "Die zeigende Hand", "it": "La mano che indica" },
+      "place": { "hu": "Nemzeti Múzeum, a Bródy Sándor utca felőli kerítés" },
+      "lat": 47.49185, "lon": 19.06255, "radius": 25,
+      "story": { "hu": "A Nemzeti Múzeum kerítésénél egy kőjel áll, rajta egy kéz, amely mutat valamit. A víz idáig is eljutott?" },
+      "task": {
+        "kind": { "hu": "Megfigyelés" },
+        "type": "choice",
+        "q": { "hu": "Mit mutat a kőjelen a kéz?" },
+        "options": [
+          { "id": "a", "t": { "hu": "Az árvíz vízszintjét" } },
+          { "id": "b", "t": { "hu": "A múzeum bejáratának irányát" } },
+          { "id": "c", "t": { "hu": "A régi városhatárt" } }
+        ],
+        "answer": ["a"],
+        "sampleNote": { "hu": "MINTA: a végleges feladvány becslés lesz (milyen magasan állt a víz); a pontos értéket bejáráskor mérjük." },
+        "hints": [
+          { "hu": "Az ügyed egy árvízről szól." },
+          { "hu": "A kéz egy magasságot mutat, nem irányt." },
+          { "hu": "A megoldás: az árvíz vízszintjét (A)." }
+        ]
+      },
+      "backup": {
+        "type": "choice",
+        "q": { "hu": "Hány ház dőlt össze Pesten az 1838-as árvízben?" },
+        "options": [ { "id": "a", "t": "153" }, { "id": "b", "t": "2281" }, { "id": "c", "t": "876" } ],
+        "answer": ["b"]
+      },
+      "facts": { "hu": "A Nemzeti Múzeum Bródy Sándor utca felőli kerítésénél kőjel mutatja kézzel a vízszintet." },
+      "source": "We Love Budapest",
+      "clue": { "hu": "A víz a Nemzeti Múzeumig is eljutott." }
+    },
+    {
+      "id": "c5",
+      "title": { "hu": "Jel a fejed fölött", "en": "A mark above your head", "de": "Eine Markierung über dem Kopf", "it": "Un segno sopra la testa" },
+      "place": { "hu": "Szent Rókus-kápolna, Rákóczi út" },
+      "lat": 47.49505, "lon": 19.06795, "radius": 25,
+      "story": { "hu": "A Rákóczi úti Szent Rókus-kápolnán is van vízszinttábla. Állj a bejárat elé, és nézz fel." },
+      "task": {
+        "kind": { "hu": "Kikövetkeztetés" },
+        "type": "choice",
+        "q": { "hu": "Miért van a jel a fejed fölött?" },
+        "options": [
+          { "id": "a", "t": { "hu": "A víz valóban ilyen magasan állt, és a kápolna bejárata a régi, alacsonyabb utcaszinten van" } },
+          { "id": "b", "t": { "hu": "Messziről látható helyre tették, a víz sokkal alacsonyabban állt" } },
+          { "id": "c", "t": { "hu": "Egy jóval későbbi árvíz jele" } }
+        ],
+        "answer": ["a"],
+        "hints": [
+          { "hu": "Hasonlítsd össze a bejárat szintjét a járdával." },
+          { "hu": "Azóta a város utcaszintje is változott." },
+          { "hu": "A megoldás: a víz valóban ilyen magasan állt, és a bejárat a régi utcaszinten van (A)." }
+        ]
+      },
+      "backup": {
+        "type": "choice",
+        "q": { "hu": "Hány ember halt meg az 1838-as árvízben?" },
+        "options": [ { "id": "a", "t": "15" }, { "id": "b", "t": "153" }, { "id": "c", "t": "2281" } ],
+        "answer": ["b"]
+      },
+      "facts": { "hu": "A Szent Rókus-kápolnán vízszinttábla jelzi az árvizet; a kápolna bejárata a régi utcaszinten van. 1838 márciusában 153 ember halt meg, Pesten 2281 ház dőlt össze." },
+      "source": "We Love Budapest",
+      "clue": { "hu": "153 halott, 2281 összedőlt ház – és utána a városnak változnia kellett." }
+    },
+    {
+      "id": "c6",
+      "final": true,
+      "title": { "hu": "Az utca neve", "en": "The name of the street", "de": "Der Name der Straße", "it": "Il nome della via" },
+      "place": { "hu": "Wesselényi utca (VII. kerület)" },
+      "lat": 47.49840, "lon": 19.06470, "radius": 40,
+      "story": { "hu": "Az utolsó nyom egy utcanév. Mielőtt lezárod a krónikát, válaszolj az ügy három kérdésére. A noteszedben minden megvan hozzá." },
+      "finalQs": [
+        { "q": { "hu": "Ki volt az árvízi hajós?" }, "options": [ { "id": "a", "t": "Széchenyi István" }, { "id": "b", "t": "Wesselényi Miklós" }, { "id": "c", "t": "Liszt Ferenc" } ], "answer": "b" },
+        { "q": { "hu": "Mi történt vele ugyanebben az időben?" }, "options": [ { "id": "a", "t": { "hu": "Bíróság elé állították" } }, { "id": "b", "t": { "hu": "Ő vezette a Lánchíd építését" } }, { "id": "c", "t": { "hu": "Külföldre költözött" } } ], "answer": "a" },
+        { "q": { "hu": "Mi változott az árvíz után?" }, "options": [ { "id": "a", "t": { "hu": "Szigorúbb építési szabályok jöttek" } }, { "id": "b", "t": { "hu": "Pestet Budára költöztették" } }, { "id": "c", "t": { "hu": "Lezárták a Dunát a hajók elől" } } ], "answer": "a" }
+      ],
+      "endings": {
+        "full": { "hu": "Pontos krónika. Wesselényi Miklós báró csónakkal mentette a pestieket, miközben pert folytattak ellene. Az árvíz után a város szigorúbb építési szabályokkal épült újra, és Liszt Ferenc jótékonysági koncertekkel segítette a károsultakat." },
+        "partial": { "hu": "A mentőt megtaláltad, de a krónikád hiányos. Wesselényi Miklós báró csónakkal mentette a pestieket, miközben pert folytattak ellene; az árvíz után pedig szigorúbb építési szabályok jöttek." },
+        "wrong": { "hu": "A krónika most tévútra ment. A valóságban Wesselényi Miklós báró volt az árvízi hajós, aki csónakkal mentette a pestieket, miközben bíróság elé állították." }
+      },
+      "facts": { "hu": "A tények a We Love Budapest cikkéből: 153 halott, Pesten 2281 összeomlott ház, Liszt jótékonysági koncertjei, utána szigorúbb építési szabályok. A végleges szöveghez több forrás kell." },
+      "source": "We Love Budapest"
+    }
+  ]
+}

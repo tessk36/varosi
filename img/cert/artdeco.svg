@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2970" height="2100" viewBox="0 0 2970 2100" preserveAspectRatio="none">
+<defs><radialGradient id="g" cx="50%" cy="45%" r="80%"><stop offset="0" stop-color="#1d2b4f"/><stop offset="1" stop-color="#0e1630"/></radialGradient></defs>
+<rect width="2970" height="2100" fill="url(#g)"/>
+<g fill="none" stroke="#d4b062">
+<rect x="70" y="70" width="2830" height="1960" stroke-width="5"/>
+<rect x="100" y="100" width="2770" height="1900" stroke-width="2"/>
+<polyline stroke-width="3" points="100,360 140,360 140,280 220,280 220,220 280,220 280,140 360,140 360,100"/>
+<line stroke-width="2" opacity=".55" x1="400.0" y1="100.0" x2="570.0" y2="100.0"/>
+<line stroke-width="2" opacity=".55" x1="398.4" y1="131.4" x2="497.8" y2="141.8"/>
+<line stroke-width="2" opacity=".55" x1="393.4" y1="162.4" x2="559.7" y2="197.7"/>
+<line stroke-width="2" opacity=".55" x1="385.3" y1="192.7" x2="480.4" y2="223.6"/>
+<line stroke-width="2" opacity=".55" x1="374.1" y1="222.0" x2="529.4" y2="291.2"/>
+<line stroke-width="2" opacity=".55" x1="359.8" y1="250.0" x2="446.4" y2="300.0"/>
+<line stroke-width="2" opacity=".55" x1="342.7" y1="276.3" x2="480.2" y2="376.3"/>
+<line stroke-width="2" opacity=".55" x1="322.9" y1="300.7" x2="397.3" y2="367.7"/>
+<line stroke-width="2" opacity=".55" x1="300.7" y1="322.9" x2="414.5" y2="449.3"/>
+<line stroke-width="2" opacity=".55" x1="276.3" y1="342.7" x2="335.1" y2="423.6"/>
+<line stroke-width="2" opacity=".55" x1="250.0" y1="359.8" x2="335.0" y2="507.0"/>
+<line stroke-width="2" opacity=".55" x1="222.0" y1="374.1" x2="262.7" y2="465.4"/>
+<line stroke-width="2" opacity=".55" x1="192.7" y1="385.3" x2="245.2" y2="547.0"/>
+<line stroke-width="2" opacity=".55" x1="162.4" y1="393.4" x2="183.2" y2="491.3"/>
+<line stroke-width="2" opacity=".55" x1="131.4" y1="398.4" x2="149.1" y2="567.4"/>
+<line stroke-width="2" opacity=".55" x1="100.0" y1="400.0" x2="100.0" y2="500.0"/>
+<path stroke-width="2" opacity=".7" d="M400,100 A300,300 0 0 1 100,400"/>
+<polyline stroke-width="3" points="2870,360 2830,360 2830,280 2750,280 2750,220 2690,220 2690,140 2610,140 2610,100"/>
+<line stroke-width="2" opacity=".55" x1="2570.0" y1="100.0" x2="2400.0" y2="100.0"/>
+<line stroke-width="2" opacity=".55" x1="2571.6" y1="131.4" x2="2472.2" y2="141.8"/>
+<line stroke-width="2" opacity=".55" x1="2576.6" y1="162.4" x2="2410.3" y2="197.7"/>
+<line stroke-width="2" opacity=".55" x1="2584.7" y1="192.7" x2="2489.6" y2="223.6"/>
+<line stroke-width="2" opacity=".55" x1="2595.9" y1="222.0" x2="2440.6" y2="291.2"/>
+<line stroke-width="2" opacity=".55" x1="2610.2" y1="250.0" x2="2523.6" y2="300.0"/>
+<line stroke-width="2" opacity=".55" x1="2627.3" y1="276.3" x2="2489.8" y2="376.3"/>
+<line stroke-width="2" opacity=".55" x1="2647.1" y1="300.7" x2="2572.7" y2="367.7"/>
+<line stroke-width="2" opacity=".55" x1="2669.3" y1="322.9" x2="2555.5" y2="449.3"/>
+<line stroke-width="2" opacity=".55" x1="2693.7" y1="342.7" x2="2634.9" y2="423.6"/>
+<line stroke-width="2" opacity=".55" x1="2720.0" y1="359.8" x2="2635.0" y2="507.0"/>
+<line stroke-width="2" opacity=".55" x1="2748.0" y1="374.1" x2="2707.3" y2="465.4"/>
+<line stroke-width="2" opacity=".55" x1="2777.3" y1="385.3" x2="2724.8" y2="547.0"/>
+<line stroke-width="2" opacity=".55" x1="2807.6" y1="393.4" x2="2786.8" y2="491.3"/>
+<line stroke-width="2" opacity=".55" x1="2838.6" y1="398.4" x2="2820.9" y2="567.4"/>
+<line stroke-width="2" opacity=".55" x1="2870.0" y1="400.0" x2="2870.0" y2="500.0"/>
+<path stroke-width="2" opacity=".7" d="M2570,100 A300,300 0 0 0 2870,400"/>
+<polyline stroke-width="3" points="100,1740 140,1740 140,1820 220,1820 220,1880 280,1880 280,1960 360,1960 360,2000"/>
+<line stroke-width="2" opacity=".55" x1="400.0" y1="2000.0" x2="570.0" y2="2000.0"/>
+<line stroke-width="2" opacity=".55" x1="398.4" y1="1968.6" x2="497.8" y2="1958.2"/>
+<line stroke-width="2" opacity=".55" x1="393.4" y1="1937.6" x2="559.7" y2="1902.3"/>
+<line stroke-width="2" opacity=".55" x1="385.3" y1="1907.3" x2="480.4" y2="1876.4"/>
+<line stroke-width="2" opacity=".55" x1="374.1" y1="1878.0" x2="529.4" y2="1808.8"/>
+<line stroke-width="2" opacity=".55" x1="359.8" y1="1850.0" x2="446.4" y2="1800.0"/>
+<line stroke-width="2" opacity=".55" x1="342.7" y1="1823.7" x2="480.2" y2="1723.7"/>
+<line stroke-width="2" opacity=".55" x1="322.9" y1="1799.3" x2="397.3" y2="1732.3"/>
+<line stroke-width="2" opacity=".55" x1="300.7" y1="1777.1" x2="414.5" y2="1650.7"/>
+<line stroke-width="2" opacity=".55" x1="276.3" y1="1757.3" x2="335.1" y2="1676.4"/>
+<line stroke-width="2" opacity=".55" x1="250.0" y1="1740.2" x2="335.0" y2="1593.0"/>
+<line stroke-width="2" opacity=".55" x1="222.0" y1="1725.9" x2="262.7" y2="1634.6"/>
+<line stroke-width="2" opacity=".55" x1="192.7" y1="1714.7" x2="245.2" y2="1553.0"/>
+<line stroke-width="2" opacity=".55" x1="162.4" y1="1706.6" x2="183.2" y2="1608.7"/>
+<line stroke-width="2" opacity=".55" x1="131.4" y1="1701.6" x2="149.1" y2="1532.6"/>
+<line stroke-width="2" opacity=".55" x1="100.0" y1="1700.0" x2="100.0" y2="1600.0"/>
+<path stroke-width="2" opacity=".7" d="M400,2000 A300,300 0 0 0 100,1700"/>
+<polyline stroke-width="3" points="2870,1740 2830,1740 2830,1820 2750,1820 2750,1880 2690,1880 2690,1960 2610,1960 2610,2000"/>
+<line stroke-width="2" opacity=".55" x1="2570.0" y1="2000.0" x2="2400.0" y2="2000.0"/>
+<line stroke-width="2" opacity=".55" x1="2571.6" y1="1968.6" x2="2472.2" y2="1958.2"/>
+<line stroke-width="2" opacity=".55" x1="2576.6" y1="1937.6" x2="2410.3" y2="1902.3"/>
+<line stroke-width="2" opacity=".55" x1="2584.7" y1="1907.3" x2="2489.6" y2="1876.4"/>
+<line stroke-width="2" opacity=".55" x1="2595.9" y1="1878.0" x2="2440.6" y2="1808.8"/>
+<line stroke-width="2" opacity=".55" x1="2610.2" y1="1850.0" x2="2523.6" y2="1800.0"/>
+<line stroke-width="2" opacity=".55" x1="2627.3" y1="1823.7" x2="2489.8" y2="1723.7"/>
+<line stroke-width="2" opacity=".55" x1="2647.1" y1="1799.3" x2="2572.7" y2="1732.3"/>
+<line stroke-width="2" opacity=".55" x1="2669.3" y1="1777.1" x2="2555.5" y2="1650.7"/>
+<line stroke-width="2" opacity=".55" x1="2693.7" y1="1757.3" x2="2634.9" y2="1676.4"/>
+<line stroke-width="2" opacity=".55" x1="2720.0" y1="1740.2" x2="2635.0" y2="1593.0"/>
+<line stroke-width="2" opacity=".55" x1="2748.0" y1="1725.9" x2="2707.3" y2="1634.6"/>
+<line stroke-width="2" opacity=".55" x1="2777.3" y1="1714.7" x2="2724.8" y2="1553.0"/>
+<line stroke-width="2" opacity=".55" x1="2807.6" y1="1706.6" x2="2786.8" y2="1608.7"/>
+<line stroke-width="2" opacity=".55" x1="2838.6" y1="1701.6" x2="2820.9" y2="1532.6"/>
+<line stroke-width="2" opacity=".55" x1="2870.0" y1="1700.0" x2="2870.0" y2="1600.0"/>
+<path stroke-width="2" opacity=".7" d="M2570,2000 A300,300 0 0 1 2870,1700"/>
+<polyline stroke-width="2.5" points="1265.0,100 1485.0,140 1705.0,100"/>
+<polyline stroke-width="2.5" points="1310.0,100 1485.0,168 1660.0,100"/>
+<polyline stroke-width="2.5" points="1355.0,100 1485.0,196 1615.0,100"/>
+<polyline stroke-width="2.5" points="1400.0,100 1485.0,224 1570.0,100"/>
+<polyline stroke-width="2.5" points="1265.0,2000 1485.0,1960 1705.0,2000"/>
+<polyline stroke-width="2.5" points="1310.0,2000 1485.0,1932 1660.0,2000"/>
+<polyline stroke-width="2.5" points="1355.0,2000 1485.0,1904 1615.0,2000"/>
+<polyline stroke-width="2.5" points="1400.0,2000 1485.0,1876 1570.0,2000"/>
+</g></svg>

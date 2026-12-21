@@ -1,0 +1,10 @@
+{
+  "name": "Városi felfedező",
+  "short_name": "Felfedező",
+  "start_url": "./#/",
+  "display": "standalone",
+  "background_color": "#f3f5f2",
+  "theme_color": "#2f7266",
+  "lang": "hu",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}

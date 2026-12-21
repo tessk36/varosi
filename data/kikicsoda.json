@@ -1,0 +1,31 @@
+{
+  "_note": "MINTA. Forrás: „Budapest sztori-séták – ellenőrzött és bővített változat”, Ki kicsoda? táblázat. Az életrajzi adatokat beépítés előtt forrásból ellenőrizni kell; az angol, német és olasz szöveg gépi fordítás, lektorálásra vár.",
+  "people": {
+    "kugler": { "name": "Kugler Henrik", "years": "",
+      "text": { "hu": "Pesti cukrászmester, 1858-ban ő alapította a későbbi Gerbeaud cukrászdát.", "en": "Pest confectioner who founded the later Gerbeaud café in 1858.", "de": "Pester Konditormeister, gründete 1858 die spätere Konditorei Gerbeaud.", "it": "Pasticciere di Pest, nel 1858 fondò la futura pasticceria Gerbeaud." } },
+    "gerbeaud": { "name": "Gerbeaud Emil", "years": "† 1919",
+      "text": { "hu": "Genfi születésű svájci cukrász, 1884-től Kugler társa, majd utódja.", "en": "Swiss confectioner born in Geneva; Kugler's partner from 1884, later his successor.", "de": "In Genf geborener Schweizer Konditor; ab 1884 Kuglers Partner, später sein Nachfolger.", "it": "Pasticciere svizzero nato a Ginevra; dal 1884 socio di Kugler, poi suo successore." } },
+    "liszt": { "name": "Liszt Ferenc", "years": "1811–1886",
+      "text": { "hu": "Zeneszerző és zongoraművész, a 19. század egyik leghíresebb zenésze.", "en": "Composer and pianist, one of the most famous musicians of the 19th century.", "de": "Komponist und Pianist, einer der berühmtesten Musiker des 19. Jahrhunderts.", "it": "Compositore e pianista, uno dei musicisti più famosi dell'Ottocento." } },
+    "deak": { "name": "Deák Ferenc", "years": "1803–1876",
+      "text": { "hu": "Politikus, „a haza bölcse”, az 1867-es kiegyezés fő magyar alakítója.", "en": "Politician, “the sage of the nation”, the leading Hungarian architect of the 1867 Compromise.", "de": "Politiker, „der Weise der Nation“, wichtigster ungarischer Gestalter des Ausgleichs von 1867.", "it": "Politico, “il saggio della patria”, principale artefice ungherese del Compromesso del 1867." } },
+    "pollack": { "name": "Pollack Mihály", "years": "1773–1855",
+      "text": { "hu": "Klasszicista építész, a Nemzeti Múzeum és a Redoute (a Vigadó elődje) tervezője.", "en": "Neoclassical architect who designed the National Museum and the Redoute, the Vigadó's predecessor.", "de": "Klassizistischer Architekt, Planer des Nationalmuseums und der Redoute, des Vorgängers der Vigadó.", "it": "Architetto neoclassico, progettò il Museo Nazionale e la Redoute, antenata del Vigadó." } },
+    "feszl": { "name": "Feszl Frigyes", "years": "1821–1884",
+      "text": { "hu": "Romantikus építész, a Pesti Vigadó tervezője.", "en": "Romantic architect who designed the Pest Vigadó.", "de": "Architekt der Romantik, Planer der Pester Vigadó.", "it": "Architetto romantico, progettista del Vigadó di Pest." } },
+    "quittner": { "name": "Quittner Zsigmond, Vágó József és Vágó László", "years": "",
+      "text": { "hu": "Pesti építészek, a szecessziós Gresham-palota tervezői.", "en": "Pest architects who designed the Art Nouveau Gresham Palace.", "de": "Pester Architekten, Planer des Jugendstil-Gresham-Palais.", "it": "Architetti di Pest, progettisti del Palazzo Gresham in stile Liberty." } },
+    "szechenyi": { "name": "Széchenyi István", "years": "1791–1860",
+      "text": { "hu": "Reformpolitikus, „a legnagyobb magyar”; az ő kezdeményezésére épült a Lánchíd, amely ma a nevét viseli.", "en": "Reform politician, “the greatest Hungarian”; the Chain Bridge, which bears his name, was built on his initiative.", "de": "Reformpolitiker, „der größte Ungar“; auf seine Initiative entstand die Kettenbrücke, die heute seinen Namen trägt.", "it": "Politico riformatore, “il più grande ungherese”; il Ponte delle Catene, che porta il suo nome, nacque su sua iniziativa." } },
+    "wtclark": { "name": "William Tierney Clark", "years": "1783–1852",
+      "text": { "hu": "Angol mérnök, a Lánchíd tervezője.", "en": "English engineer who designed the Chain Bridge.", "de": "Englischer Ingenieur, Planer der Kettenbrücke.", "it": "Ingegnere inglese, progettista del Ponte delle Catene." } },
+    "aclark": { "name": "Clark Ádám (Adam Clark)", "years": "1811–1866",
+      "text": { "hu": "Skót mérnök, a Lánchíd építésvezetője és a Váralagút tervezője; Budapesten telepedett le.", "en": "Scottish engineer who managed the building of the Chain Bridge and designed the Castle Tunnel; he settled in Budapest.", "de": "Schottischer Ingenieur, Bauleiter der Kettenbrücke und Planer des Burgtunnels; ließ sich in Budapest nieder.", "it": "Ingegnere scozzese, diresse i lavori del Ponte delle Catene e progettò il tunnel del Castello; si stabilì a Budapest." } },
+    "dembinski": { "name": "Henryk Dembiński", "years": "1791–1864",
+      "text": { "hu": "Lengyel tábornok, 1849-ben a magyar honvédsereg fővezére.", "en": "Polish general, commander-in-chief of the Hungarian army in 1849.", "de": "Polnischer General, 1849 Oberbefehlshaber der ungarischen Armee.", "it": "Generale polacco, nel 1849 comandante in capo dell'esercito ungherese." } },
+    "schmahl": { "name": "Schmahl Henrik", "years": "1846–1912",
+      "text": { "hu": "Építész, a Párisi Udvar tervezője; az átadást nem érte meg.", "en": "Architect of the Párisi Udvar; he did not live to see it opened.", "de": "Architekt des Párisi Udvar; die Eröffnung erlebte er nicht mehr.", "it": "Architetto del Párisi Udvar; non ne vide l'inaugurazione." } },
+    "wesselenyi": { "name": "Wesselényi Miklós", "years": "",
+      "text": { "hu": "Reformkori politikus, báró. Az 1838-as pesti árvízben csónakkal mentette az embereket, ezért „árvízi hajósként” emlegetik.", "en": "Baron and reform-era politician. During the 1838 flood in Pest he rescued people by boat, so he is remembered as “the boatman of the flood”.", "de": "Baron und Politiker der Reformzeit. Beim Hochwasser 1838 rettete er Menschen mit dem Boot und wird daher „Schiffer der Flut“ genannt.", "it": "Barone e politico dell'età delle riforme. Nella piena del 1838 salvò persone in barca: per questo è ricordato come “il barcaiolo dell'alluvione”." } }
+  }
+}
