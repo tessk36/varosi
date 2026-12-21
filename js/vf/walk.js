@@ -4,7 +4,7 @@ import { $, $$, esc, app, toast, onCleanup } from "../ui.js";
 import { t, tx, pick, lang, prefs } from "./i18n.js";
 import { loadPkg, icon, bottomBar, settingsItem, backLink, sheet, closeSheet, rich, plain, whoIds, langNote, sampleBadge,
   watchGps, distTo, fmtM, walkMin, gmapsLink, routeMap, store, setLast, bindWho, loadPeople, whoCard, armButton } from "./common.js";
-import { player } from "./tts.js";
+import { player, prefetch } from "./tts.js";
 import { routeLength } from "../geo.js";
 import { DEMO } from "../api.js";
 
@@ -138,6 +138,7 @@ export async function viewStation(id, n) {
     const lv = getS(id).level || "short";
     const obj = st[lv] || st.medium || st.short;
     $("#sText").innerHTML = rich(pick(obj).text) + langNote(obj);
+    if (prefs.get().read !== "off") { prefetch(audioItem(p, st, lv)); if (next) prefetch(audioItem(p, next, lv)); }
     $$("[data-lv]").forEach(b => { b.classList.toggle("on", b.dataset.lv === lv); b.setAttribute("aria-selected", b.dataset.lv === lv); });
     drawPlayer();
   };
