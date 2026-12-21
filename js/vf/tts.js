@@ -1,6 +1,6 @@
 // Felolvasás. Sorrend:
 //   1. saját API-kulcs (Gemini TTS) – ha a Beállításokban meg van adva; a kész hang a böngészőben gyorsítótárba kerül
-//   2. előre legyártott hangfájl (magyarul Gemini, angolul/németül/olaszul Piper)
+//   2. előre legyártott hangfájl (Piper minden nyelven; a Vigadó téri hosszú magyar szöveg Gemini)
 //   3. a böngésző hangja (Web Speech API)
 // Ha az 1. nem sikerül (nincs net, lejárt kulcs, kvóta), szó nélkül a 2–3. jön.
 import { prefs } from "./i18n.js";

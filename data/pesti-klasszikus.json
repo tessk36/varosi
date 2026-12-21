@@ -3,7 +3,12 @@
   "mode": "walk",
   "sample": true,
   "_note": "MINTA. A szövegek a jóváhagyásra váró „Budapest sztori-séták – ellenőrzött és bővített változat” 1. túrájából készültek. A koordináták becsültek (±20–40 m), bejáráskor pontosítani kell. Az angol, német és olasz szöveg gépi fordítás, lektorálásra vár; a Vigadó téri szöveg a hangpróba fordítása.",
-  "title": { "hu": "Pesti klasszikus", "en": "Pest classic", "de": "Pester Klassiker", "it": "Pest classica" },
+  "title": {
+    "hu": "Pesti klasszikus",
+    "en": "Pest classic",
+    "de": "Pester Klassiker",
+    "it": "Pest classica"
+  },
   "subtitle": {
     "hu": "Hogyan épült újra Pest árvíz, háború és szabadságharc után.",
     "en": "How Pest was rebuilt after flood, war and revolution.",
@@ -18,13 +23,26 @@
     "de": "Ebener, befestigter Weg an der Donau und in der Innenstadt. Zum Ufer-Denkmal führen Treppe und Rampe (vor Ort prüfen).",
     "it": "Percorso piano e pavimentato lungo il Danubio e in centro. Al monumento sul lungofiume portano scale e rampa (da verificare sul posto)."
   },
-  "sources": ["We Love Budapest: Budapest 1838-as árvize és nyomai", "Wikipedia: Café Gerbeaud", "Wikipedia: Adam Clark", "vigado.hu; Infostart, 2014", "Four Seasons sajtóadatok"],
+  "sources": [
+    "We Love Budapest: Budapest 1838-as árvize és nyomai",
+    "Wikipedia: Café Gerbeaud",
+    "Wikipedia: Adam Clark",
+    "vigado.hu; Infostart, 2014",
+    "Four Seasons sajtóadatok"
+  ],
   "nextMystery": "arviz-1838",
   "stations": [
     {
       "id": "gerbeaud",
-      "name": { "hu": "Vörösmarty tér, Gerbeaud", "en": "Vörösmarty Square, Gerbeaud", "de": "Vörösmarty-Platz, Gerbeaud", "it": "Piazza Vörösmarty, Gerbeaud" },
-      "lat": 47.49675, "lon": 19.05025, "radius": 40,
+      "name": {
+        "hu": "Vörösmarty tér, Gerbeaud",
+        "en": "Vörösmarty Square, Gerbeaud",
+        "de": "Vörösmarty-Platz, Gerbeaud",
+        "it": "Piazza Vörösmarty, Gerbeaud"
+      },
+      "lat": 47.49675,
+      "lon": 19.05025,
+      "radius": 40,
       "short": {
         "hu": "A város leghíresebb cukrászdája egy alapító nevét viseli – csak éppen nem az alapítóét.",
         "en": "The city's most famous café bears a founder's name – just not the founder's.",
@@ -43,19 +61,62 @@
         "de": "Die Fassade und Aufschrift der Konditorei: Wessen Name steht dort, der des Gründers oder des Nachfolgers?",
         "it": "L'insegna della pasticceria: di chi è il nome, del fondatore o del successore?"
       },
-      "families": { "hu": "Miért nem az alapító neve áll a cukrászdán?" },
-      "visitors": { "hu": "Egy svájci cukrász Budapesten, aki névből márkát csinált." },
+      "families": {
+        "hu": "Miért nem az alapító neve áll a cukrászdán?"
+      },
+      "visitors": {
+        "hu": "Egy svájci cukrász Budapesten, aki névből márkát csinált."
+      },
       "source": "Wikipedia: Café Gerbeaud",
       "quiz": {
-        "q": { "hu": "Melyik évben kapta vissza a cukrászda a Gerbeaud nevet?", "en": "In which year did the café get the Gerbeaud name back?", "de": "In welchem Jahr erhielt die Konditorei den Namen Gerbeaud zurück?", "it": "In che anno la pasticceria riebbe il nome Gerbeaud?" },
-        "options": [ { "id": "a", "t": "1870" }, { "id": "b", "t": "1948" }, { "id": "c", "t": "1984" } ],
+        "q": {
+          "hu": "Melyik évben kapta vissza a cukrászda a Gerbeaud nevet?",
+          "en": "In which year did the café get the Gerbeaud name back?",
+          "de": "In welchem Jahr erhielt die Konditorei den Namen Gerbeaud zurück?",
+          "it": "In che anno la pasticceria riebbe il nome Gerbeaud?"
+        },
+        "options": [
+          {
+            "id": "a",
+            "t": "1870"
+          },
+          {
+            "id": "b",
+            "t": "1948"
+          },
+          {
+            "id": "c",
+            "t": "1984"
+          }
+        ],
         "answer": "c"
+      },
+      "audio": {
+        "short": {
+          "en": "audio/pesti-klasszikus/gerbeaud.short.en.mp3",
+          "de": "audio/pesti-klasszikus/gerbeaud.short.de.mp3",
+          "it": "audio/pesti-klasszikus/gerbeaud.short.it.mp3",
+          "hu": "audio/pesti-klasszikus/gerbeaud.short.hu.mp3"
+        },
+        "medium": {
+          "hu": "audio/pesti-klasszikus/gerbeaud.medium.hu.mp3"
+        },
+        "long": {
+          "hu": "audio/pesti-klasszikus/gerbeaud.long.hu.mp3"
+        }
       }
     },
     {
       "id": "vigado",
-      "name": { "hu": "Pesti Vigadó", "en": "Pest Vigadó", "de": "Pester Vigadó", "it": "Vigadó di Pest" },
-      "lat": 47.49595, "lon": 19.04860, "radius": 40,
+      "name": {
+        "hu": "Pesti Vigadó",
+        "en": "Pest Vigadó",
+        "de": "Pester Vigadó",
+        "it": "Vigadó di Pest"
+      },
+      "lat": 47.49595,
+      "lon": 19.0486,
+      "radius": 40,
       "short": {
         "hu": "A bálház, amelyet kétszer rombolt le a háború, és négyszer nyitott meg.",
         "en": "The ballroom destroyed twice by war and opened four times.",
@@ -74,19 +135,62 @@
         "de": "Den Fassadenschmuck: Was macht diesen Stil für Feszl „ungarisch“?",
         "it": "Le decorazioni della facciata: cosa rende “ungherese” questo stile secondo Feszl?"
       },
-      "families": { "hu": "Számold meg a homlokzat íveit vagy szobrait (a helyes számot bejáráskor rögzítjük)." },
-      "visitors": { "hu": "Az épület, amelyet kétszer rombolt le a háború." },
+      "families": {
+        "hu": "Számold meg a homlokzat íveit vagy szobrait (a helyes számot bejáráskor rögzítjük)."
+      },
+      "visitors": {
+        "hu": "Az épület, amelyet kétszer rombolt le a háború."
+      },
       "source": "vigado.hu; Infostart, 2014; Wikipedia",
       "quiz": {
-        "q": { "hu": "Hányszor nyitott meg ez a ház (új épületként vagy újranyitásként)?", "en": "How many times has this house opened (as a new building or a reopening)?", "de": "Wie oft wurde dieses Haus eröffnet (als Neubau oder Wiedereröffnung)?", "it": "Quante volte è stata inaugurata questa casa (nuova o riaperta)?" },
-        "options": [ { "id": "a", "t": "2" }, { "id": "b", "t": "3" }, { "id": "c", "t": "4" } ],
+        "q": {
+          "hu": "Hányszor nyitott meg ez a ház (új épületként vagy újranyitásként)?",
+          "en": "How many times has this house opened (as a new building or a reopening)?",
+          "de": "Wie oft wurde dieses Haus eröffnet (als Neubau oder Wiedereröffnung)?",
+          "it": "Quante volte è stata inaugurata questa casa (nuova o riaperta)?"
+        },
+        "options": [
+          {
+            "id": "a",
+            "t": "2"
+          },
+          {
+            "id": "b",
+            "t": "3"
+          },
+          {
+            "id": "c",
+            "t": "4"
+          }
+        ],
         "answer": "c"
+      },
+      "audio": {
+        "short": {
+          "en": "audio/pesti-klasszikus/vigado.short.en.mp3",
+          "de": "audio/pesti-klasszikus/vigado.short.de.mp3",
+          "it": "audio/pesti-klasszikus/vigado.short.it.mp3",
+          "hu": "audio/pesti-klasszikus/vigado.short.hu.mp3"
+        },
+        "medium": {
+          "hu": "audio/pesti-klasszikus/vigado.medium.hu.mp3"
+        },
+        "long": {
+          "hu": "audio/pesti-klasszikus/vigado.long.hu.mp3"
+        }
       }
     },
     {
       "id": "vigado-ter",
-      "name": { "hu": "Vigadó tér, vízszintjelző emlékmű", "en": "Vigadó Square, flood level memorial", "de": "Vigadó-Platz, Hochwasserdenkmal", "it": "Piazza Vigadó, monumento alle piene" },
-      "lat": 47.49555, "lon": 19.04735, "radius": 35,
+      "name": {
+        "hu": "Vigadó tér, vízszintjelző emlékmű",
+        "en": "Vigadó Square, flood level memorial",
+        "de": "Vigadó-Platz, Hochwasserdenkmal",
+        "it": "Piazza Vigadó, monumento alle piene"
+      },
+      "lat": 47.49555,
+      "lon": 19.04735,
+      "radius": 35,
       "short": {
         "hu": "Ez az emlékmű az 1876 óta mért pesti árvizek szintjét mutatja. A legnagyobb, az 1838-as, hiányzik róla.",
         "en": "This memorial shows the floods measured in Pest since 1876. The biggest one, from 1838, is missing.",
@@ -105,30 +209,89 @@
         "de": "Dieses Denkmal am Donauufer zeigt die Höhe aller Hochwasser, die hier seit 1876 gemessen wurden. Suche die höchste Markierung und schau dir ihre Jahreszahl an! Vielleicht fällt dir auf, dass das größte Hochwasser in der Geschichte von Pest fehlt, das von 1838. Warum? Weil seine Markierung so hoch läge, dass sie sogar das Dach des Kassenhäuschens daneben überragen würde. Im März 1838 starben 153 Menschen, und in Pest stürzten 2281 Häuser ein. In diesen Tagen wurde {{wesselenyi|Miklós Wesselényi}} zum Schiffer der Flut, der mit seinem Boot Menschen rettete. Die Donau war nicht immer sanft.",
         "it": "Questo monumento sulla riva del Danubio mostra l'altezza di tutte le piene misurate qui dal 1876. Cerca il segno più alto e guarda il suo anno! Forse noterai che manca la piena più grande della storia di Pest, quella del 1838. Perché? Perché il suo segno sarebbe così alto da superare perfino il tetto della biglietteria accanto. Nel marzo del 1838 morirono 153 persone, e a Pest crollarono 2281 case. In quei giorni {{wesselenyi|Miklós Wesselényi}} divenne il barcaiolo dell'alluvione, che salvava le persone con la sua barca. Il Danubio non è sempre stato mite."
       },
-      "audio": { "long": { "hu": "audio/pesti-klasszikus/vigado-ter.hu.mp3", "en": "audio/pesti-klasszikus/vigado-ter.en.mp3", "de": "audio/pesti-klasszikus/vigado-ter.de.mp3", "it": "audio/pesti-klasszikus/vigado-ter.it.mp3" } },
+      "audio": {
+        "long": {
+          "hu": "audio/pesti-klasszikus/vigado-ter.hu.mp3",
+          "en": "audio/pesti-klasszikus/vigado-ter.en.mp3",
+          "de": "audio/pesti-klasszikus/vigado-ter.de.mp3",
+          "it": "audio/pesti-klasszikus/vigado-ter.it.mp3"
+        },
+        "short": {
+          "en": "audio/pesti-klasszikus/vigado-ter.short.en.mp3",
+          "de": "audio/pesti-klasszikus/vigado-ter.short.de.mp3",
+          "it": "audio/pesti-klasszikus/vigado-ter.short.it.mp3",
+          "hu": "audio/pesti-klasszikus/vigado-ter.short.hu.mp3"
+        },
+        "medium": {
+          "en": "audio/pesti-klasszikus/vigado-ter.medium.en.mp3",
+          "de": "audio/pesti-klasszikus/vigado-ter.medium.de.mp3",
+          "it": "audio/pesti-klasszikus/vigado-ter.medium.it.mp3",
+          "hu": "audio/pesti-klasszikus/vigado-ter.medium.hu.mp3"
+        }
+      },
       "look": {
         "hu": "A legmagasabb jelzést és az évszámát.",
         "en": "The highest mark and its year.",
         "de": "Die höchste Markierung und ihre Jahreszahl.",
         "it": "Il segno più alto e il suo anno."
       },
-      "families": { "hu": "Állj a jelek mellé: melyik árvíz érne a fejed fölé?" },
-      "visitors": { "hu": "A Duna nem mindig volt szelíd." },
+      "families": {
+        "hu": "Állj a jelek mellé: melyik árvíz érne a fejed fölé?"
+      },
+      "visitors": {
+        "hu": "A Duna nem mindig volt szelíd."
+      },
       "source": "We Love Budapest: Budapest 1838-as árvize és nyomai",
       "quiz": {
-        "q": { "hu": "Miért hiányzik az emlékműről az 1838-as árvíz?", "en": "Why is the 1838 flood missing from the memorial?", "de": "Warum fehlt das Hochwasser von 1838 auf dem Denkmal?", "it": "Perché sul monumento manca la piena del 1838?" },
+        "q": {
+          "hu": "Miért hiányzik az emlékműről az 1838-as árvíz?",
+          "en": "Why is the 1838 flood missing from the memorial?",
+          "de": "Warum fehlt das Hochwasser von 1838 auf dem Denkmal?",
+          "it": "Perché sul monumento manca la piena del 1838?"
+        },
         "options": [
-          { "id": "a", "t": { "hu": "1876 előtt még senki sem mért árvizet", "en": "Nobody measured floods before 1876", "de": "Vor 1876 hat niemand Hochwasser gemessen", "it": "Prima del 1876 nessuno misurava le piene" } },
-          { "id": "b", "t": { "hu": "A jele a jegypénztár tetejénél is magasabbra kerülne", "en": "Its mark would be higher than the ticket office roof", "de": "Seine Markierung läge höher als das Dach des Kassenhäuschens", "it": "Il suo segno sarebbe più alto del tetto della biglietteria" } },
-          { "id": "c", "t": { "hu": "Az emlékmű csak a budai árvizeket mutatja", "en": "The memorial only shows floods in Buda", "de": "Das Denkmal zeigt nur Hochwasser in Buda", "it": "Il monumento mostra solo le piene di Buda" } }
+          {
+            "id": "a",
+            "t": {
+              "hu": "1876 előtt még senki sem mért árvizet",
+              "en": "Nobody measured floods before 1876",
+              "de": "Vor 1876 hat niemand Hochwasser gemessen",
+              "it": "Prima del 1876 nessuno misurava le piene"
+            }
+          },
+          {
+            "id": "b",
+            "t": {
+              "hu": "A jele a jegypénztár tetejénél is magasabbra kerülne",
+              "en": "Its mark would be higher than the ticket office roof",
+              "de": "Seine Markierung läge höher als das Dach des Kassenhäuschens",
+              "it": "Il suo segno sarebbe più alto del tetto della biglietteria"
+            }
+          },
+          {
+            "id": "c",
+            "t": {
+              "hu": "Az emlékmű csak a budai árvizeket mutatja",
+              "en": "The memorial only shows floods in Buda",
+              "de": "Das Denkmal zeigt nur Hochwasser in Buda",
+              "it": "Il monumento mostra solo le piene di Buda"
+            }
+          }
         ],
         "answer": "b"
       }
     },
     {
       "id": "gresham",
-      "name": { "hu": "Gresham-palota, Széchenyi tér", "en": "Gresham Palace, Széchenyi Square", "de": "Gresham-Palais, Széchenyi-Platz", "it": "Palazzo Gresham, piazza Széchenyi" },
-      "lat": 47.49985, "lon": 19.04790, "radius": 40,
+      "name": {
+        "hu": "Gresham-palota, Széchenyi tér",
+        "en": "Gresham Palace, Széchenyi Square",
+        "de": "Gresham-Palais, Széchenyi-Platz",
+        "it": "Palazzo Gresham, piazza Széchenyi"
+      },
+      "lat": 47.49985,
+      "lon": 19.0479,
+      "radius": 40,
       "short": {
         "hu": "Egy londoni biztosító szecessziós palotája a Duna-parton, ma szálloda.",
         "en": "A London insurer's Art Nouveau palace on the Danube, now a hotel.",
@@ -147,19 +310,72 @@
         "de": "Den Schmuck oben an der Fassade und das schmiedeeiserne Tor.",
         "it": "Le decorazioni in cima alla facciata e il cancello in ferro battuto."
       },
-      "families": { "hu": "Keress a homlokzaton egy növényi mintát." },
-      "visitors": { "hu": "Egy londoni biztosító palotája a Duna-parton." },
+      "families": {
+        "hu": "Keress a homlokzaton egy növényi mintát."
+      },
+      "visitors": {
+        "hu": "Egy londoni biztosító palotája a Duna-parton."
+      },
       "source": "Four Seasons sajtóadatok",
       "quiz": {
-        "q": { "hu": "Milyen stílusú a Gresham-palota?", "en": "What style is the Gresham Palace?", "de": "Welchen Stil hat das Gresham-Palais?", "it": "Di che stile è il Palazzo Gresham?" },
-        "options": [ { "id": "a", "t": { "hu": "Szecesszió", "en": "Art Nouveau", "de": "Jugendstil", "it": "Liberty" } }, { "id": "b", "t": "Art deco" }, { "id": "c", "t": { "hu": "Klasszicizmus", "en": "Neoclassicism", "de": "Klassizismus", "it": "Neoclassicismo" } } ],
+        "q": {
+          "hu": "Milyen stílusú a Gresham-palota?",
+          "en": "What style is the Gresham Palace?",
+          "de": "Welchen Stil hat das Gresham-Palais?",
+          "it": "Di che stile è il Palazzo Gresham?"
+        },
+        "options": [
+          {
+            "id": "a",
+            "t": {
+              "hu": "Szecesszió",
+              "en": "Art Nouveau",
+              "de": "Jugendstil",
+              "it": "Liberty"
+            }
+          },
+          {
+            "id": "b",
+            "t": "Art deco"
+          },
+          {
+            "id": "c",
+            "t": {
+              "hu": "Klasszicizmus",
+              "en": "Neoclassicism",
+              "de": "Klassizismus",
+              "it": "Neoclassicismo"
+            }
+          }
+        ],
         "answer": "a"
+      },
+      "audio": {
+        "short": {
+          "en": "audio/pesti-klasszikus/gresham.short.en.mp3",
+          "de": "audio/pesti-klasszikus/gresham.short.de.mp3",
+          "it": "audio/pesti-klasszikus/gresham.short.it.mp3",
+          "hu": "audio/pesti-klasszikus/gresham.short.hu.mp3"
+        },
+        "medium": {
+          "hu": "audio/pesti-klasszikus/gresham.medium.hu.mp3"
+        },
+        "long": {
+          "hu": "audio/pesti-klasszikus/gresham.long.hu.mp3"
+        }
       }
     },
     {
       "id": "lanchid",
-      "name": { "hu": "Széchenyi Lánchíd", "en": "Széchenyi Chain Bridge", "de": "Széchenyi-Kettenbrücke", "it": "Ponte delle Catene Széchenyi" },
-      "lat": 47.49905, "lon": 19.04640, "radius": 45,
+      "name": {
+        "hu": "Széchenyi Lánchíd",
+        "en": "Széchenyi Chain Bridge",
+        "de": "Széchenyi-Kettenbrücke",
+        "it": "Ponte delle Catene Széchenyi"
+      },
+      "lat": 47.49905,
+      "lon": 19.0464,
+      "radius": 45,
       "short": {
         "hu": "A város első állandó Duna-hídja, és a mérnök, aki megmentette.",
         "en": "The city's first permanent Danube bridge, and the engineer who saved it.",
@@ -178,20 +394,59 @@
         "de": "Die Löwen am Brückenkopf und die Kettenglieder.",
         "it": "I leoni alla testa del ponte e gli anelli delle catene."
       },
-      "families": { "hu": "Hány oroszlán őrzi a hidat?" },
-      "visitors": { "hu": "A város első állandó Duna-hídja, angol és skót mérnökökkel." },
+      "families": {
+        "hu": "Hány oroszlán őrzi a hidat?"
+      },
+      "visitors": {
+        "hu": "A város első állandó Duna-hídja, angol és skót mérnökökkel."
+      },
       "source": "Wikipedia: Adam Clark",
       "quiz": {
-        "q": { "hu": "Két Clark, egy híd: ki tervezte a Lánchidat?", "en": "Two Clarks, one bridge: who designed the Chain Bridge?", "de": "Zwei Clarks, eine Brücke: Wer plante die Kettenbrücke?", "it": "Due Clark, un ponte: chi progettò il Ponte delle Catene?" },
-        "options": [ { "id": "a", "t": "William Tierney Clark" }, { "id": "b", "t": "Adam Clark" } ],
+        "q": {
+          "hu": "Két Clark, egy híd: ki tervezte a Lánchidat?",
+          "en": "Two Clarks, one bridge: who designed the Chain Bridge?",
+          "de": "Zwei Clarks, eine Brücke: Wer plante die Kettenbrücke?",
+          "it": "Due Clark, un ponte: chi progettò il Ponte delle Catene?"
+        },
+        "options": [
+          {
+            "id": "a",
+            "t": "William Tierney Clark"
+          },
+          {
+            "id": "b",
+            "t": "Adam Clark"
+          }
+        ],
         "answer": "a"
+      },
+      "audio": {
+        "short": {
+          "en": "audio/pesti-klasszikus/lanchid.short.en.mp3",
+          "de": "audio/pesti-klasszikus/lanchid.short.de.mp3",
+          "it": "audio/pesti-klasszikus/lanchid.short.it.mp3",
+          "hu": "audio/pesti-klasszikus/lanchid.short.hu.mp3"
+        },
+        "medium": {
+          "hu": "audio/pesti-klasszikus/lanchid.medium.hu.mp3"
+        },
+        "long": {
+          "hu": "audio/pesti-klasszikus/lanchid.long.hu.mp3"
+        }
       }
     },
     {
       "id": "parisi-udvar",
       "extra": true,
-      "name": { "hu": "Extra, esőben: Párisi Udvar", "en": "Extra, for rainy days: Párisi Udvar", "de": "Extra bei Regen: Párisi Udvar", "it": "Extra, con la pioggia: Párisi Udvar" },
-      "lat": 47.49325, "lon": 19.05555, "radius": 40,
+      "name": {
+        "hu": "Extra, esőben: Párisi Udvar",
+        "en": "Extra, for rainy days: Párisi Udvar",
+        "de": "Extra bei Regen: Párisi Udvar",
+        "it": "Extra, con la pioggia: Párisi Udvar"
+      },
+      "lat": 47.49325,
+      "lon": 19.05555,
+      "radius": 40,
       "short": {
         "hu": "Fedett passzázs a Ferenciek terén; a tervezője nem érte meg az átadást.",
         "en": "A covered arcade on Ferenciek Square; its architect did not live to see it open.",
@@ -201,12 +456,43 @@
       "medium": {
         "hu": "{{schmahl|Schmahl Henrik}} tervezte a Belvárosi Takarékpénztárnak, 1909–1913 között épült. Schmahl az átadást nem érte meg, 1912-ben meghalt. Ma szálloda és kávézó működik benne."
       },
-      "look": { "hu": "A passzázs mennyezetét." },
+      "look": {
+        "hu": "A passzázs mennyezetét."
+      },
       "source": "Saját forrás (sztori-séták)",
       "quiz": {
-        "q": { "hu": "Ki tervezte a Párisi Udvart?", "en": "Who designed the Párisi Udvar?", "de": "Wer plante den Párisi Udvar?", "it": "Chi progettò il Párisi Udvar?" },
-        "options": [ { "id": "a", "t": "Feszl Frigyes" }, { "id": "b", "t": "Schmahl Henrik" }, { "id": "c", "t": "Pollack Mihály" } ],
+        "q": {
+          "hu": "Ki tervezte a Párisi Udvart?",
+          "en": "Who designed the Párisi Udvar?",
+          "de": "Wer plante den Párisi Udvar?",
+          "it": "Chi progettò il Párisi Udvar?"
+        },
+        "options": [
+          {
+            "id": "a",
+            "t": "Feszl Frigyes"
+          },
+          {
+            "id": "b",
+            "t": "Schmahl Henrik"
+          },
+          {
+            "id": "c",
+            "t": "Pollack Mihály"
+          }
+        ],
         "answer": "b"
+      },
+      "audio": {
+        "short": {
+          "en": "audio/pesti-klasszikus/parisi-udvar.short.en.mp3",
+          "de": "audio/pesti-klasszikus/parisi-udvar.short.de.mp3",
+          "it": "audio/pesti-klasszikus/parisi-udvar.short.it.mp3",
+          "hu": "audio/pesti-klasszikus/parisi-udvar.short.hu.mp3"
+        },
+        "medium": {
+          "hu": "audio/pesti-klasszikus/parisi-udvar.medium.hu.mp3"
+        }
       }
     }
   ]
